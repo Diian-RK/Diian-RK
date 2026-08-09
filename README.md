@@ -19,7 +19,7 @@ Busco minha primeira oportunidade na área de tecnologia, onde possa aplicar meu
 
 ### 🔗 Conecte-se comigo
 
-[LinkedIn](www.linkedin.com/in/daniel-costa-gusmão-171495254)
+(www.linkedin.com/in/daniel-costa-gusmão-171495254)
 
 <!--
 **Diian-RK/Diian-RK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
