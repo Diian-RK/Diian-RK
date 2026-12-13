@@ -44,7 +44,7 @@ Olá! Eu sou o **Daniel Costa Gusmão**, estudante de **Engenharia de Software**
 
   <!-- COMPUTADOR DE TUBO EM PIXEL ART -->
   <h4>🖥️ Estação de Desenvolvimento</h4>
-  <img src="./pc_tubo.png" width="85%" alt="Pixel Art Retro PC"/>
+  <img src="./pc_tubo2.png" width="85%" alt="Pixel Art Retro PC"/>
 
   <br/><br/>
 
