@@ -51,7 +51,7 @@ Olá! Eu sou o **Daniel Costa Gusmão**, estudante de **Engenharia de Software**
   <br/><br/>
 
   <!-- GRÁFICO 3D ISOMÉTRICO ROXO -->
-  <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="3D Contributions Graph" />
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contributions Graph" />
 
   <!-- JOGO DA COBRINHA DOS COMMITS -->
   <h4>🐍 Contribuições (Snake Game)</h4>
