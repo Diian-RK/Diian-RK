@@ -2,13 +2,13 @@
 
   <!-- TEXTO EM PIXEL ART ROXO -->
   <a href="https://github.com/Diian-RK">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=850&height=70&lines=Daniel+Gusm%C3%A3o;Engenharia+de+Software;Foco+em+Backend%2C+Cloud+%26+Automa%C3%A7%C3%A3o" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=850&height=70&lines=Daniel+Costa+Gusm%C3%A3o;Engenharia+de+Software;Foco+em+Backend%2C+Cloud+%26+Automa%C3%A7%C3%A3o" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- BANNER PIXEL ART URBANO COM NEVE (arquivo banner.gif subido no repositório) -->
-  <img src="./banner.gif" width="100%" alt="Pixel Art City Snow Banner"/>
+  <!-- BANNER PIXEL ART URBANO COM NEVE -->
+  <img src="./banner2.gif" width="100%" alt="Pixel Art City Snow Banner"/>
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ### 👾 Sobre mim
 
-Estudante de **Engenharia de Software** construindo sistemas reais em **Python**, bancos de dados relacionais e infraestrutura **Linux** 24/7. Buscando oportunidade de **Estágio em Engenharia de Software / Backend**.
+Olá! Eu sou o **Daniel Costa Gusmão**, estudante de **Engenharia de Software** construindo sistemas reais em **Python**, bancos de dados relacionais e infraestrutura **Linux** 24/7. Buscando oportunidade de **Estágio em Engenharia de Software / Backend**.
 
 ---
 
