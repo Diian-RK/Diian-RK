@@ -48,6 +48,11 @@ Olá! Eu sou o **Daniel Costa Gusmão**, estudante de **Engenharia de Software**
 
   <br/><br/>
 
+  <br/><br/>
+
+  <!-- GRÁFICO 3D ISOMÉTRICO ROXO -->
+  <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="3D Contributions Graph" />
+
   <!-- JOGO DA COBRINHA DOS COMMITS -->
   <h4>🐍 Contribuições (Snake Game)</h4>
   <img src="https://raw.githubusercontent.com/Diian-RK/Diian-RK/output/github-snake-dark.svg" width="100%" alt="Snake Game" />
